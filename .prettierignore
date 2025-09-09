@@ -1,0 +1,18 @@
+# 忽略构建输出
+dist/
+build/
+
+# 忽略依赖
+node_modules/
+
+# 忽略配置文件
+*.config.js
+*.config.ts
+
+# 忽略包管理文件
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 忽略 ESLint 配置
+eslint.config.js
